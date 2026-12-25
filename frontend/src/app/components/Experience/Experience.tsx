@@ -30,12 +30,54 @@ const Experience = () => {
         </a>
       </section>
       <section className="experience-section" aria-label="Work experience">
+
+        <article className="experience-card">
+  <header className="experience-card-header">
+    <h2 className="experience-role">
+      Sr. DevOps Engineer Level-II
+    </h2>
+    <p className="experience-company">
+      Cloud Omnium Limited
+    </p>
+    <p className="experience-meta">
+      Full-time · Apr 2026 – Present · Dhaka, Bangladesh · On-site
+    </p>
+  </header>
+
+  <ul className="experience-bullets">
+    <li>
+      Designed, deployed, and maintained cloud-native infrastructure
+      across Kubernetes environments.
+    </li>
+    <li>
+      Implemented Infrastructure as Code (IaC) using Terraform and
+      automated infrastructure provisioning processes.
+    </li>
+    <li>
+      Deployed and managed observability platforms using SigNoz,
+      OpenTelemetry, Prometheus, Grafana, and centralized logging solutions.
+    </li>
+    <li>
+      Built monitoring dashboards, alerting systems, and service health
+      checks to improve platform reliability and reduce incident response time.
+    </li>
+    <li>
+      Designed and implemented containerized application deployments
+      using Docker, Helm Charts, and Kubernetes best practices.
+    </li>
+  </ul>
+
+  <ExperienceSkills
+    skills="Kubernetes, Docker, Terraform, Helm, SigNoz, OpenTelemetry, Prometheus, Grafana, Infrastructure as Code (IaC), CI/CD"
+  />
+</article>
+        
         <article className="experience-card">
           <header className="experience-card-header">
             <h2 className="experience-role">DevOps Engineer</h2>
             <p className="experience-company">Geonode</p>
             <p className="experience-meta">
-              Full-time · Dec 2023 – Present · Remote
+              Full-time · Dec 2023 – Apr 2026 · Remote
             </p>
           </header>
           <ul className="experience-bullets">
